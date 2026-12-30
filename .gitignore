@@ -1,0 +1,14 @@
+# Repositório de apresentação: lista positiva.
+# Nenhum código-fonte, banco, executável ou arquivo de usuário é versionado por padrão.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/ARQUITETURA.md
+!/docs/CHANGELOG.md
+!/assets/
+!/assets/painel.png
+!/assets/planejamento.png
+!/assets/calendario.png
+!/assets/acesso.png
+!/assets/celular.png
